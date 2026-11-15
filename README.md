@@ -44,6 +44,7 @@ This repository contains the basic Python projects I created while learning Pyth
 36.Decimal to Binary
 37.simple intrest
 38.future day finder
+39.camelcse to snakecase
 ## 🎯 Purpose
 
 The purpose of this repository is to practice Python programming and improve my problem-solving skills by building small projects.
