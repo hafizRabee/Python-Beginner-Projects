@@ -45,6 +45,7 @@ This repository contains the basic Python projects I created while learning Pyth
 37.simple intrest
 38.future day finder
 39.camelcse to snakecase
+40.calender-generator
 ## 🎯 Purpose
 
 The purpose of this repository is to practice Python programming and improve my problem-solving skills by building small projects.
