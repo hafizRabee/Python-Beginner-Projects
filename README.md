@@ -47,6 +47,7 @@ This repository contains the basic Python projects I created while learning Pyth
 39.camelcse to snakecase
 40.calender-generator
 41.Excel-File-Creator
+42.seond-largest-finder
 ## 🎯 Purpose
 
 The purpose of this repository is to practice Python programming and improve my problem-solving skills by building small projects.
