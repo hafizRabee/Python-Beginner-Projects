@@ -49,6 +49,7 @@ This repository contains 43 Python projects that I have developed while learning
 41. Excel File Creator
 42. Second Largest Finder
 43. English Spell Corrector
+44. password-strength-checker
 
 ## 🎯 Purpose
 
