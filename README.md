@@ -2,7 +2,7 @@
 
 Welcome to my Python Beginner Projects repository!
 
-This repository contains 43 Python projects that I have developed while learning Python programming. Each project helps me strengthen my programming fundamentals, logical thinking, and problem-solving skills.
+This repository contains 44 Python projects that I have developed while learning Python programming. Each project helps me strengthen my programming fundamentals, logical thinking, and problem-solving skills.
 
 ## 📂 Projects
 
