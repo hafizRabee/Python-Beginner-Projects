@@ -50,6 +50,7 @@ This repository contains 44 Python projects that I have developed while learning
 42. Second Largest Finder
 43. English Spell Corrector
 44. password-strength-checker
+45. QR Code Generator
 
 ## 🎯 Purpose
 
