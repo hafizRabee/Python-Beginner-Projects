@@ -51,6 +51,7 @@ This repository contains 44 Python projects that I have developed while learning
 43. English Spell Corrector
 44. password-strength-checker
 45. QR Code Generator
+46. 46-Typing-speed-test
 
 ## 🎯 Purpose
 
